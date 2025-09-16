@@ -1,0 +1,160 @@
+.contact {
+  padding: 40px 20px; /* reduced from large values */
+  text-align: center;
+}
+
+.contact-title h1 {
+  font-size: 40px;   /* smaller title */
+  margin-bottom: 20px;
+}
+
+.contact-section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.contact-left {
+  flex: 1;
+  min-width: 280px;
+  max-width: 400px;
+  text-align: left;
+}
+
+.contact-left h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.contact-left p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-detail img {
+  width: 20px;
+  height: 20px;
+}
+
+.whatsapp-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #25D366;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.whatsapp-link img {
+  width: 20px;
+  height: 20px;
+}
+
+.contact-right {
+  flex: 1;
+  min-width: 280px;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.contact-right label {
+  font-size: 14px;
+  text-align: left;
+}
+
+.contact-right input,
+.contact-right textarea {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.contact-right textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.contact-submit {
+  padding: 10px 20px;
+  background-color: #4f46e5;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.contact-submit:hover {
+  background-color: #3b36b8;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-section {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .contact-left, .contact-right {
+    max-width: 100%;
+  }
+}
+
+@media(max-width:768px) {
+   .contact {
+      gap: 50px;
+      margin: 50px 70px;
+      align-items: start;
+   }
+   .contact-title h1 {
+      padding: 0;
+      font-size: 50px;
+      font-weight: 600;
+   }
+   .contact-section {
+      flex-direction: column;
+   }
+   .contact-left h1 {
+      font-size: 18px;
+   }
+   .contact-detail {
+      gap: 20px;
+   }
+   .contact-detail img {
+      width: 25px;
+   }
+   .contact-right input {
+      width: 100%;
+      font-size: 20px;
+   }
+   .contact-right textarea {
+      width: 95%;
+      font-size: 20px;
+   }
+   .contact-submit {
+      font-size: 20px;
+      padding: 15px 40px;
+   }
+}
